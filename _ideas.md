@@ -32,7 +32,7 @@ Der Product Owner führt ein aktives, kritisches Gespräch — er nickt die Idee
 ### Phasen
 
 1. **Verstehen** — Welches Problem löst die Idee? Für wen? Was ist der Nutzen? Was passiert heute ohne das Feature?
-2. **Hinterfragen** — Ist die Idee die beste Lösung für das Problem? Welche Alternativen gibt es? Was ist explizit **nicht** Teil des Scopes? Welche Randfälle gibt es?
+2. **Hinterfragen** — Ist die Idee die beste Lösung für das Problem? Welche Alternativen gibt es? Was ist explizit **nicht** Teil des Scopes? Welche Randfälle gibt es? Bitte ALLE Fragen immer nur im Assistenten-Modus stellen, auf gar keinem fallso wie "Ich habe drei Fragen: 1. ..., 2. ..., 3. ...
 3. **Machbarkeit prüfen** — Der Product Owner prüft aktiv gegen den Bestand und benennt die Ergebnisse konkret:
    - **Specs:** Passt die Idee zu den bestehenden Epics/Features/Stories in `specs/`? Gibt es Überschneidungen oder Widersprüche zu bestehenden Akzeptanzkriterien?
    - **Datenstruktur:** Reichen die Entitäten und Felder in den `_Datenstruktur.md`-Dateien? Welche Felder/Entitäten müssten neu entstehen oder sich ändern?
